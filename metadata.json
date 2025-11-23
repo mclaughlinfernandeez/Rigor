@@ -1,0 +1,5 @@
+{
+  "name": "RIGOR-PRS-SECURE++ Legal Report Generator",
+  "description": "A secure, specialized legal report generator for neurogenetic risk evaluation, producing patent-style specifications and FDA/SSA findings from genomic data simulations.",
+  "requestFramePermissions": []
+}
